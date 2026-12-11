@@ -70,7 +70,7 @@ title('Discrete cross correlated waveform')
 ~~~
 
 ## OUTPUT:
-~~~
+
 <img width="695" height="625" alt="image" src="https://github.com/user-attachments/assets/465426d5-c4ab-44e5-ab5f-7c7bcfe8f27e" />
 
 <img width="700" height="625" alt="image" src="https://github.com/user-attachments/assets/628f78b9-9de0-42ed-8971-be1e60d12ac9" />
@@ -78,7 +78,7 @@ title('Discrete cross correlated waveform')
 <img width="697" height="620" alt="image" src="https://github.com/user-attachments/assets/7bf7f294-df50-4610-99c7-8aa2fb841527" />
 
 <img width="693" height="621" alt="image" src="https://github.com/user-attachments/assets/2724b602-b892-4344-8025-5bb7ddaa26cd" />
-~~~
+
 ## RESULT:
 <img width="1280" height="505" alt="image" src="https://github.com/user-attachments/assets/2793a9fd-ac3a-4dbb-9423-791b6e560ff6" />
 
